@@ -1,0 +1,58 @@
+{
+  "_说明": "可选配置：复制为 config.json 后按需修改；不创建 config.json 时使用内置默认值，行为不变。以下均为当前默认值示例，非法键/超出范围的值会被警告并忽略。看门狗运行中修改 config.json 会自动热加载。",
+  "portal_map": [
+    [
+      "10.5.",
+      "192.168.40.2"
+    ],
+    [
+      "192.168.40.",
+      "192.168.40.2"
+    ]
+  ],
+  "portal_path": "/a79.htm",
+  "eportal_port": 801,
+  "default_operator": "中国移动",
+  "default_suffix": "@cmcc",
+  "campus_wifi_prefixes": [
+    "jxyy"
+  ],
+  "campus_wifi_allowlist": [
+    "jxyy-28-203-5g",
+    "jxyy-28-203",
+    "jxyy-28-205-5g",
+    "jxyy-28-205"
+  ],
+  "campus_wifi_priority": [
+    "jxyy-28-205-5g",
+    "jxyy-28-205",
+    "jxyy-28-203-5g",
+    "jxyy-28-203"
+  ],
+  "max_retries": 12,
+  "retry_interval": 5,
+  "http_timeout": 8,
+  "watch_interval": 120,
+  "watch_skip_interval": 30,
+  "watch_ip_poll": 3.0,
+  "watch_heartbeat": 7200,
+  "heartbeat_interval": 30,
+  "auth_reject_backoff_base": 30,
+  "auth_reject_backoff_max": 600,
+  "network_backoff_max": 60,
+  "notify_failure_threshold": 5,
+  "notify_cooldown": 1800,
+  "campus_wifi_min_signal": 15,
+  "wifi_connect_timeout": 18,
+  "wifi_dhcp_timeout": 20,
+  "wifi_max_attempts": 4,
+  "wifi_fail_cooldown": 600,
+  "wifi_roam_max_current_signal": 65,
+  "wifi_roam_min_candidate_signal": 50,
+  "wifi_roam_signal_delta": 25,
+  "wifi_roam_confirm_rounds": 3,
+  "log_keep_days": 2,
+  "log_max_bytes": 5242880,
+  "crash_log_max_bytes": 1048576,
+  "notify_enabled": true
+}

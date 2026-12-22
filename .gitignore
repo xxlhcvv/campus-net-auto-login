@@ -1,0 +1,5 @@
+credentials.json
+config.json
+*.log
+heartbeat*
+__pycache__/
